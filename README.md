@@ -85,6 +85,7 @@ En az beş farklı karar eşiği için duyarlılık, kesinlik, yakalanan hasta, 
 
 Ön işleme, model eğitimi ve karar eşiği seçimi süreçlerinde veri sızıntısının önlenmesi esas alınacaktır.
 
+
 ## Proje Dosya Yapısı
 
 ```text
@@ -92,13 +93,8 @@ heart-disease-prediction-a1/
 ├── data/
 │   ├── raw/
 │   └── processed/
-├── docs/
 ├── notebooks/
-├── outputs/
-│   ├── figures/
-│   └── tables/
 ├── powerbi/
-├── presentation/
 ├── reports/
 ├── .gitignore
 └── README.md
@@ -108,12 +104,8 @@ heart-disease-prediction-a1/
 |---|---|
 | data/raw | Orijinal veri seti |
 | data/processed | Temizlenmiş veri ve veri ayrımları |
-| docs | Kaynak belgeler ve proje dokümantasyonu |
 | notebooks | Analiz ve modelleme defterleri |
-| outputs/figures | Analiz grafikleri |
-| outputs/tables | Analiz ve değerlendirme tabloları |
 | powerbi | Power BI raporu |
-| presentation | Proje sunumu |
 | reports | Proje raporu |
 
 ## Kullanılacak Teknolojiler
